@@ -1,0 +1,20 @@
+:root {
+  --lavender-purple: #9b5de5ff;
+  --deep-pink: #f15bb5ff;
+  --banana-cream: #fee440ff;
+  --deep-sky-blue: #00bbf9ff;
+  --aquamarine: #00f5d4ff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Chewy", system-ui;
+  background: var(--deep-sky-blue);
+  min-height: 100vh;
+  color: #1a1a1a;
+}
